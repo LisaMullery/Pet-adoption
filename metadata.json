@@ -1,0 +1,6 @@
+{
+  "name": "温馨家园 - 动物领养中心",
+  "description": "一个温馨明快的动物领养网站，提供狗和猫的详细领养信息，帮助它们寻找温暖的家。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
